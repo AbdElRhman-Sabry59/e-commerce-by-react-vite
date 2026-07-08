@@ -6,7 +6,7 @@ import ContextData from "./components/header/context/ContextData";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename="/e-commerce-by-react-vite">
       <ContextData>
         <App />
       </ContextData>
