@@ -1,0 +1,23 @@
+<svg viewBox="0 0 680 420" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>Shopping From Me logo</title>
+<desc>A circular logo with a shopping bag icon in coral and teal, with the store name Shopping From Me below it</desc>
+
+<circle cx="340" cy="150" r="110" fill="#F0997B"/>
+<circle cx="340" cy="150" r="110" fill="none" stroke="#4A1B0C" stroke-width="2" opacity="0.15"/>
+
+<path d="M280 130 L280 115 Q280 85 340 85 Q400 85 400 115 L400 130" fill="none" stroke="#4A1B0C" stroke-width="9" stroke-linecap="round"/>
+
+<rect x="260" y="128" width="160" height="130" rx="14" fill="#04342C"/>
+<rect x="260" y="128" width="160" height="26" rx="14" fill="#0F6E56"/>
+
+<circle cx="300" cy="192" r="7" fill="#F0997B"/>
+<circle cx="380" cy="192" r="7" fill="#F0997B"/>
+
+<path d="M300 199 Q340 225 380 199" fill="none" stroke="#F0997B" stroke-width="4" stroke-linecap="round"/>
+
+<circle cx="430" cy="80" r="14" fill="#FAC775"/>
+<path d="M430 68 L433 76 L441 76 L435 81 L437 89 L430 84 L423 89 L425 81 L419 76 L427 76 Z" fill="#4A1B0C"/>
+
+<text x="340" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="46" font-weight="700" fill="#4A1B0C" letter-spacing="1">Shopping</text>
+<text x="340" y="378" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-style="italic" fill="#D85A30" letter-spacing="2">from me</text>
+</svg>

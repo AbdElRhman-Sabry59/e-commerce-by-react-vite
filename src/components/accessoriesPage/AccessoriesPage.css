@@ -1,0 +1,84 @@
+.accessories-page {
+    font-family: 'Poppins', sans-serif;
+    color: #2b2b2b;
+}
+
+/* Hero */
+.accessories-hero {
+    background-color: #2b2b2b;
+    color: #fff;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.accessories-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.accessories-hero p {
+    font-size: 16px;
+    color: #ddd;
+}
+
+/* Content */
+.accessories-content {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 50px 20px 80px;
+}
+
+.accessories-header {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.accessories-header p {
+    font-size: 14px;
+    color: #555;
+}
+
+.accessories-header span {
+    color: #ff4141;
+    font-weight: 600;
+}
+
+/* Grid */
+.accessories-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.accessories-empty {
+    text-align: center;
+    color: #999;
+    font-size: 15px;
+    margin-top: 60px;
+}
+
+/* Responsive */
+@media(max-width: 1024px) {
+    .accessories-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media(max-width: 768px) {
+    .accessories-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .accessories-hero h1 {
+        font-size: 32px;
+    }
+}
+
+@media(max-width: 480px) {
+    .accessories-grid {
+        grid-template-columns: 1fr;
+    }
+}

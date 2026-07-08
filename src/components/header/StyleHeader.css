@@ -1,0 +1,418 @@
+/* ==========================================================================
+   StyleHeader.css — Variant 2: "Heritage Emporium"
+   A different classic register than v1: centered logo composition,
+   framed hairline borders, ornamental flourishes, dot-indicator nav
+   (like a fine printed menu or an old department-store nameplate).
+   ========================================================================== */
+
+:root {
+    --color-forest: #1F3B32;
+    --color-forest-soft: #29483D;
+    --color-ivory: #F6F1E4;
+    --color-ivory-dim: #ECE4CF;
+    --color-brass: #A9762F;
+    --color-brass-light: #C79A55;
+    --color-maroon: #6E2A34;
+    --color-text-muted: #6B7568;
+
+    --font-display: "Libre Baskerville", Georgia, "Times New Roman", serif;
+    --font-body: "Jost", "Segoe UI", Helvetica, Arial, sans-serif;
+
+    --header-max-width: 1280px;
+    --transition-fast: 180ms ease;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Jost:wght@400;500;600&display=swap");
+
+* {
+    box-sizing: border-box;
+}
+
+/* ==========================================================================
+   TOP HEADER — search / centered logo / icons, framed in brass hairlines
+   ========================================================================== */
+
+.top-header {
+    background: var(--color-ivory);
+    border-bottom: 1px solid var(--color-brass-light);
+    padding: 22px 0 18px;
+}
+
+.top-header .container {
+    max-width: var(--header-max-width);
+    margin: 0 auto;
+    padding: 0 32px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 24px;
+}
+
+/* Centered logo — the ornamental flourish now lives inside logo.svg
+   itself, so no extra pseudo-element lines are added here (avoids a
+   doubled decoration). */
+.top-header .logo {
+    grid-column: 2;
+    display: inline-flex;
+    align-items: center;
+    line-height: 0;
+}
+
+.top-header .logo img {
+    height: 44px;
+    width: auto;
+}
+
+/* Search — left column */
+.searchForPro {
+    grid-column: 1;
+    justify-self: start;
+    width: 100%;
+    max-width: 300px;
+    display: flex;
+    align-items: stretch;
+    background: transparent;
+    border: 1px solid var(--color-brass);
+    border-radius: 0;
+}
+
+.searchForPro input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px 14px;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    color: var(--color-forest);
+}
+
+.searchForPro input::placeholder {
+    color: var(--color-text-muted);
+}
+
+.searchForPro button {
+    border: none;
+    border-left: 1px solid var(--color-brass);
+    background: transparent;
+    color: var(--color-brass);
+    padding: 0 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.searchForPro button:hover {
+    background: var(--color-brass);
+    color: var(--color-ivory);
+}
+
+/* Icons — right column, outline badges */
+.icons {
+    grid-column: 3;
+    justify-self: end;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.icon-box {
+    position: relative;
+    display: inline-flex;
+    color: var(--color-forest);
+    font-size: 1.15rem;
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+.icon-box:hover {
+    color: var(--color-maroon);
+}
+
+.icon-box span {
+    position: absolute;
+    top: -10px;
+    right: -13px;
+    min-width: 17px;
+    height: 17px;
+    padding: 0 3px;
+    border-radius: 50%;
+    background: var(--color-ivory);
+    border: 1.5px solid var(--color-brass);
+    color: var(--color-forest);
+    font-family: var(--font-body);
+    font-size: 0.62rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ==========================================================================
+   BOTTOM HEADER — deep forest band, centered small-caps nav with dot markers
+   ========================================================================== */
+
+.bottom-header {
+    background: var(--color-forest);
+}
+
+.bottom-header .container {
+    max-width: var(--header-max-width);
+    margin: 0 auto;
+    padding: 13px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Category — pill outline */
+.category {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.menu-icon {
+    font-size: 1.1rem;
+    color: var(--color-ivory);
+    cursor: pointer;
+    display: none;
+}
+
+.category select {
+    appearance: none;
+    -webkit-appearance: none;
+    border: 1px solid var(--color-brass-light);
+    border-radius: 999px;
+    background: transparent;
+    padding: 7px 26px 7px 16px;
+    font-family: var(--font-body);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--color-ivory);
+    cursor: pointer;
+    background-image: linear-gradient(45deg, transparent 50%, var(--color-brass-light) 50%),
+        linear-gradient(135deg, var(--color-brass-light) 50%, transparent 50%);
+    background-position: right 12px top 55%, right 6px top 55%;
+    background-size: 5px 5px, 5px 5px;
+    background-repeat: no-repeat;
+}
+
+.category select option {
+    color: var(--color-forest);
+    background: var(--color-ivory);
+}
+
+.category select:focus-visible {
+    outline: 2px solid var(--color-brass-light);
+    outline-offset: 2px;
+}
+
+/* Nav — centered, dot indicator above active/hover instead of underline */
+.navLinks {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navLinks li {
+    position: relative;
+}
+
+.navLinks li a {
+    position: relative;
+    display: inline-block;
+    padding-top: 12px;
+    font-family: var(--font-body);
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-ivory-dim);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+.navLinks li a::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 4px;
+    height: 4px;
+    background: var(--color-brass-light);
+    border-radius: 50%;
+    transform: translateX(-50%) scale(0);
+    transition: transform var(--transition-fast);
+}
+
+.navLinks li a:hover,
+.navLinks li a.active {
+    color: var(--color-ivory);
+}
+
+.navLinks li a:hover::before,
+.navLinks li a.active::before {
+    transform: translateX(-50%) scale(3);
+
+}
+
+/* Auth links — outline buttons */
+.register {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.register a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 16px;
+    border: 1px solid var(--color-brass-light);
+    font-family: var(--font-body);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--color-ivory);
+    text-decoration: none;
+    transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.register a svg {
+    font-size: 0.95rem;
+}
+
+.register a:hover {
+    background: var(--color-brass-light);
+    color: var(--color-forest);
+}
+
+/* ==========================================================================
+   RESPONSIVE
+   ========================================================================== */
+
+@media (max-width: 992px) {
+    .searchForPro {
+        max-width: 220px;
+    }
+
+    .navLinks {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .top-header .container {
+        grid-template-columns: auto 1fr auto;
+        row-gap: 14px;
+    }
+
+    .searchForPro {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        max-width: 100%;
+        justify-self: stretch;
+    }
+
+    .top-header .logo {
+        grid-column: 2;
+    }
+
+    .icons {
+        grid-column: 3;
+    }
+
+    .bottom-header .container {
+        flex-wrap: wrap;
+        padding: 12px 20px;
+    }
+
+    .menu-icon {
+        display: inline-flex;
+    }
+
+    .navLinks {
+        order: 3;
+        flex-basis: 100%;
+        justify-content: flex-start;
+        gap: 20px;
+        overflow-x: auto;
+        padding-top: 10px;
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+    .navLinks::-webkit-scrollbar {
+        display: none;
+    }
+
+    .navLinks li a {
+        white-space: nowrap;
+    }
+
+    .register a span {
+        display: none;
+    }
+
+    .register a {
+        padding: 8px 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .top-header {
+        padding: 16px 0 14px;
+    }
+
+    .top-header .container {
+        padding: 0 16px;
+        gap: 14px;
+    }
+
+    .top-header .logo::before,
+    .top-header .logo::after {
+        width: 18px;
+    }
+
+    .top-header .logo img {
+        height: 32px;
+    }
+
+    .icons {
+        gap: 14px;
+    }
+
+    .icon-box {
+        font-size: 1.05rem;
+    }
+
+    .category select {
+        font-size: 0.66rem;
+        padding: 6px 22px 6px 12px;
+    }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+
+    .navLinks li a,
+    .navLinks li a::before,
+    .searchForPro button,
+    .icon-box,
+    .register a {
+        transition: none;
+    }
+}

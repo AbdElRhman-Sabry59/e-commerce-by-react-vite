@@ -1,0 +1,186 @@
+/* ===================================================
+   Product.css
+   ---------------------------------------------------
+   Shares the same design tokens as SlideProduct.css
+=================================================== */
+
+.product {
+    --bg-card: #1b1e29;
+    --text-primary: #f2f3f7;
+    --text-muted: #8b90a8;
+    --accent: #6c7bff;
+    --accent-2: #4cd6e0;
+    --font-display: "Sora", "Segoe UI", sans-serif;
+    --font-body: "Inter", "Segoe UI", sans-serif;
+
+    background: var(--bg-card);
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    padding: 28px 24px 24px;
+    max-width: 280px;
+    margin: 20px auto;
+    position: relative;
+    transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.product .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* signature: soft gradient glow ring on hover, echoes the slide's accent line */
+.product:hover {
+    transform: translateY(-6px);
+    border-color: rgba(108, 123, 255, 0.35);
+    box-shadow: 0 20px 40px -12px rgba(108, 123, 255, 0.35);
+}
+
+.product .img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at 50% 40%, rgba(108, 123, 255, 0.15), transparent 70%);
+    border-radius: 14px;
+    margin-bottom: 18px;
+    overflow: hidden;
+}
+
+.product .img img {
+    max-width: 78%;
+    max-height: 78%;
+    object-fit: contain;
+    filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.45));
+    transition: transform 0.35s ease;
+}
+
+.product:hover .img img {
+    transform: scale(1.05) translateY(-4px);
+}
+
+.product h2 {
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 600;
+    text-transform: capitalize;
+    color: var(--text-primary);
+    margin: 0 0 10px;
+}
+
+.product .stars {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 14px;
+    color: var(--accent-2);
+    font-size: 0.85rem;
+}
+
+.product .price {
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: -0.01em;
+}
+
+@media (max-width: 480px) {
+    .product {
+        max-width: 100%;
+    }
+}
+
+.star-filled {
+    color: #ffc107;
+}
+
+.star-empty {
+    color: #ddd;
+}
+
+.product .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    margin-top: 16px;
+}
+
+.product .btn button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex: 1;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    color: #ffffff;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease;
+    box-shadow: 0 8px 18px -8px rgba(108, 123, 255, 0.6);
+}
+
+.product .btn button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px -8px rgba(108, 123, 255, 0.75);
+    opacity: 0.95;
+}
+
+.product .btn button:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 10px -4px rgba(108, 123, 255, 0.5);
+}
+
+.product .btn>svg {
+    font-size: 1.4rem;
+    color: var(--accent-2);
+    flex-shrink: 0;
+    transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.product:hover .btn>svg {
+    color: var(--accent);
+    transform: scale(1.1);
+}
+
+.added.disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    background-color: gray;
+}
+
+.fav-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #f2f2f2;
+    color: #888;
+    cursor: pointer;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+
+.fav-icon:hover {
+    background-color: #ffe1e1;
+    color: #e74c3c;
+    transform: scale(1.08);
+}
+
+.fav-icon.active {
+    background-color: #e74c3c;
+    color: #ffffff;
+}
+
+.fav-icon.active:hover {
+    background-color: #d63c2e;
+}

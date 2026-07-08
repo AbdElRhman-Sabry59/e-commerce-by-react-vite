@@ -1,0 +1,217 @@
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.datails {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    background: #fff;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* عمود الصورة كامل */
+.details-img {
+    flex: 1 1 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.details-img>img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: contain;
+    background: #f8f9fa;
+    border-radius: 12px;
+    padding: 20px;
+    transition: transform 0.3s ease;
+}
+
+.details-img>img:hover {
+    transform: scale(1.03);
+}
+
+/* صف الصور المصغرة */
+.properity-img {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+.properity-img img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 8px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.properity-img img:hover {
+    border-color: #1a1a1a;
+    transform: translateY(-3px);
+}
+
+
+
+/* المحتوى */
+.details-content {
+    flex: 1 1 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.details-content h2 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0;
+}
+
+/* النجوم */
+.stars {
+    display: flex;
+    gap: 4px;
+    color: #ffc107;
+    font-size: 18px;
+}
+
+/* السعر */
+.price {
+    font-size: 28px;
+    font-weight: 800;
+    color: #e63946;
+    margin: 8px 0;
+}
+
+.details-content p {
+    font-size: 15px;
+    color: #555;
+    margin: 0;
+}
+
+.details-content p:nth-of-type(1) {
+    color: #2a9d8f;
+    font-weight: 600;
+}
+
+/* الوصف */
+.desc {
+    font-size: 15px;
+    color: #666;
+    line-height: 1.8;
+    margin: 10px 0;
+}
+
+/* تنبيه الكمية */
+.details-content p:last-of-type {
+    color: #e63946;
+    font-weight: 600;
+    font-size: 14px;
+    background: #fff0f0;
+    padding: 8px 12px;
+    border-radius: 8px;
+    display: inline-block;
+    width: fit-content;
+}
+
+/* زر الإضافة للسلة */
+.btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.btn button {
+    background: linear-gradient(135deg, #1a1a1a, #333);
+    color: #fff;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn button:hover {
+    background: linear-gradient(135deg, #333, #555);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn svg {
+    font-size: 22px;
+    color: #1a1a1a;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.btn svg:hover {
+    color: #e63946;
+}
+
+/* أيقونات المشاركة والمفضلة */
+.details-icons {
+    display: flex;
+    gap: 16px;
+    margin-top: 10px;
+}
+
+.details-icons svg {
+    font-size: 20px;
+    color: #777;
+    fill: #777;
+    /* ✅ أضف دي */
+    cursor: pointer;
+    padding: 10px;
+    background: #f1f1f1;
+    border-radius: 50%;
+    width: 20px;
+    /* ✅ وأضف دول كمان */
+    height: 20px;
+    box-sizing: content-box;
+    transition: all 0.3s ease;
+}
+
+.details-icons svg:hover {
+    background: #e63946;
+    fill: #fff;
+    color: #fff;
+    transform: scale(1.1);
+}
+
+
+/* استجابة للشاشات الصغيرة */
+@media (max-width: 768px) {
+    .datails {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .details-content h2 {
+        font-size: 22px;
+    }
+
+    .price {
+        font-size: 24px;
+    }
+
+    .properity-img img {
+        width: 55px;
+        height: 55px;
+    }
+}
